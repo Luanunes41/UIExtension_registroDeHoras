@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+package-lock.json.bak
+
+# Logs
+*.log
+debug.log
+out.log
+npm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+
+# HubSpot local development
+local.json
+local.json.bak
+.hscli/
+
+# AI assistant / agent config (not for upload)
+CLAUDE.md
+.claude/
+.cursor/
+.windsurf/
+.github/copilot-instructions.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo

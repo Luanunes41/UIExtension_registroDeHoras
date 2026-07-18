@@ -1,0 +1,8 @@
+{
+  "uid": "app_function_get_task_sessions",
+  "type": "app-function",
+  "config": {
+    "entrypoint": "/app/functions/get-task-sessions.js",
+    "secretKeys": []
+  }
+}

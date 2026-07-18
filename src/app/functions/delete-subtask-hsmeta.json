@@ -1,0 +1,8 @@
+{
+  "uid": "app_function_delete_subtask",
+  "type": "app-function",
+  "config": {
+    "entrypoint": "/app/functions/delete-subtask.js",
+    "secretKeys": []
+  }
+}

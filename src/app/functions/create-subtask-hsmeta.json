@@ -1,0 +1,8 @@
+{
+  "uid": "app_function_create_subtask",
+  "type": "app-function",
+  "config": {
+    "entrypoint": "/app/functions/create-subtask.js",
+    "secretKeys": []
+  }
+}

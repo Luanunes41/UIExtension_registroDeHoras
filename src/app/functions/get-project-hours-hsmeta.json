@@ -1,0 +1,8 @@
+{
+  "uid": "app_function_get_project_hours",
+  "type": "app-function",
+  "config": {
+    "entrypoint": "/app/functions/get-project-hours.js",
+    "secretKeys": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "uid": "lancamentohoras_app",
+  "type": "app",
+  "config": {
+    "description": "Apontamento de horas por sessão em Tasks/Subtasks, associado a Projeto e Serviço.",
+    "name": "Registro de Horas",
+    "distribution": "private",
+    "auth": {
+      "type": "static",
+      "requiredScopes": [
+        "oauth",
+        "crm.objects.projects.read",
+        "crm.objects.projects.write",
+        "crm.objects.services.read",
+        "crm.objects.services.write"
+      ],
+      "optionalScopes": [],
+      "conditionallyRequiredScopes": []
+    },
+    "permittedUrls": {
+      "fetch": [],
+      "iframe": [],
+      "img": []
+    },
+    "support": {
+      "supportEmail": "support@example.com",
+      "documentationUrl": "https://example.com/docs",
+      "supportUrl": "https://example.com/support",
+      "supportPhone": "+18005555555"
+    }
+  }
+}

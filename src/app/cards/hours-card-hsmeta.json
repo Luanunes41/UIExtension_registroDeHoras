@@ -1,0 +1,10 @@
+{
+  "uid": "card_hours",
+  "type": "card",
+  "config": {
+    "name": "Registro de Horas",
+    "location": "crm.record.tab",
+    "entrypoint": "/app/cards/HoursCard.tsx",
+    "objectTypes": ["PROJECT", "SERVICE"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "uid": "app_function_update_subtask",
+  "type": "app-function",
+  "config": {
+    "entrypoint": "/app/functions/update-subtask.js",
+    "secretKeys": []
+  }
+}
